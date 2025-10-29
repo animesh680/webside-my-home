@@ -1,0 +1,219 @@
+/* font awsome theke niye asechi */
+.open-sans-normal {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+ 
+  /* eikhane kuno number digit dibe  */
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+/* shared style */
+.secondary-bg{
+    background-color: #FFF8F3;
+}
+.text-primary{
+    color: #FD6E0A;
+}
+.dark-1{
+    color: #181818;
+}
+.dark-2{
+    color: #474747;
+}
+.dark-3{
+    color: #757575;
+}
+.btn-primary{
+    background-color:#FD6E0A;
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    padding: 18px 35px;
+    border-radius: 5px;
+    border: none;
+
+}
+.section-title{
+    font-size: 35px;
+    font-weight: bold;
+    color: #181818;
+}
+.section-description{
+    font-size: 18px;
+    color: #757575;
+
+}
+.text-center{
+    text-align: center;
+}
+
+/*     header   */
+ .header{
+    background-image: url(../images/developer.png),url(../images/header_bg.png);
+    /* eikhane amra repeat ta control korte pari 
+      */
+    background-repeat:no-repeat;
+    background-position: top left , bottom right;
+    /* background-position: bottom right , top left  ; eivabe dile hobe na 
+    karon top and left ache amader developer and , bottom and right ache amader
+     bg image ta jeta position korechi */
+ }
+
+
+
+
+/* nav styles */
+nav{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    margin: 0 200px;
+}
+.nav-title{
+    font-weight: 800;
+    font-size: 45px;
+    
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    
+}
+nav ul li{
+    /* fota gula cole jabe  */
+    list-style: none;
+    margin: 50px;
+}
+nav ul li a{
+    /* nav li a {} dile hobe but eita mane hoilo j underline ta cole 
+    jabe  */
+    text-decoration: none;
+    font-size: 20px;
+
+}
+/* banner style */
+.banner{
+    /* display flex kore dile seta left and right borabor coel jabe  */
+    display: flex;
+    justify-content: space-between;
+    margin: 0 35px 0 200px;
+}
+.banner-content{
+    max-width: 580px;
+    height: 670px;
+}
+.banner-greetings{
+    font-size: 45px;
+    font-weight:600;
+}
+.banner-title{
+    font-weight: 600;
+    font-size: 85px;
+
+}
+.banner-description{
+    font-size: 18px;
+    font-weight:400;
+
+}
+.banner-profile-pic{
+    width: 580px;
+    height: ;
+}
+/* main style */
+main{
+ width:1140px;
+ margin: 0 auto;
+}
+main section{
+    margin-top: 130px;
+}
+/* about style */
+.about{
+    border-radius: 10px;
+    padding: 130px 150px;
+    text-align: center;
+    /* margin-top mane hoilo ja header and main er vitoer gap dite hobe 
+      */
+    
+
+
+}
+.item-description{
+    font-weight: bold;
+
+}
+.about-items{
+    display: flex;
+    /* eikhane sudhu around dile hobe na 
+    eikhane space-around dite hobe  */
+    justify-content:space-around;
+}
+/* skills section style */
+.skills-container{
+    display: flex;
+    gap: 24px;
+}
+.skill{
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0px 6px 50px 0px rgba(0,0,0,0.06);
+}
+/* resume section styles */
+.resume-container{
+    display: flex;
+    gap: 24px;
+}
+ .experience-sub-title{
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 0px;
+ }
+
+.experience-description .experience-sub-title{
+    color: #757575;
+}
+.resume hr{
+    margin: 30px 5px; ;
+}
+.btn-section-style{
+    text-align: center;
+    /* padding: 30px; */
+}
+.resume-download-cv-controller{
+ margin: 30px;
+}
+/* footer style  */
+footer{
+    padding: 130px 230px;
+    display: flex;
+    gap: 100px;
+}
+.footer-column{
+    width: 50%;
+}
+footer input[type="text"], footer input[type="email"],footer textarea{
+    height:64px ;
+    border-radius: 5px;
+    background-color: white;
+    display: block;
+    width:100% ;
+    padding: 10px 20px;
+    margin-bottom: 24px;
+    border: none;                                
+}
+/* responsive media query */
+.hide{
+    display: none;
+}
+
+@media screen and (max-width:576px){
+   .skills-container{
+     flex-direction:column;
+   }
+
+}
+   
+
+
